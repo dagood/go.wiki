@@ -5,7 +5,7 @@
 
 | ID | Status | Started | Last Report |
 | --- | --- | --- | --- |
-| [12341](https://dev.azure.com/dnceng/internal/_build/results?buildId=1234) | 🏃 | 2022-10-12 20:24 | 2022-10-12 20:41 |
+| [12341](https://dev.azure.com/dnceng/internal/_build/results?buildId=1234) | 🏃 | 2022-10-12 20:24 | 2022-10-12 20:42 |
 
 ### microsoft-go2
 
@@ -31,6 +31,8 @@
 | --- | --- | --- | --- |
 | [12345](https://dev.azure.com/dnceng/internal/_build/results?buildId=1234) | 🏃 | 2022-10-12 20:24 | 2022-10-12 20:38 |
 
+<sub>[Data](https://github.com/dagood/go/wiki/releasego-report-Data-5)</sub>
+
 <!-- DATA [
   {
     "ID": "12341",
@@ -38,7 +40,7 @@
     "Name": "microsoft-go1",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=1234",
     "Symbol": "🏃",
-    "LastUpdate": "2022-10-12T20:41:44.3646852Z",
+    "LastUpdate": "2022-10-12T20:42:26.0033541Z",
     "StartTime": "2022-10-12T20:24:58.3540854Z"
   },
   {
