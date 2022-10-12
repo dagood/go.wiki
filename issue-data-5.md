@@ -7,6 +7,12 @@
 | --- | --- | --- | --- |
 | [12341](https://dev.azure.com/dnceng/internal/_build/results?buildId=1234) | 🏃 | 2022-10-12 20:23 | 2022-10-12 20:23 |
 
+### microsoft-go3
+
+| ID | Status | Started | Last Report |
+| --- | --- | --- | --- |
+| [12343](https://dev.azure.com/dnceng/internal/_build/results?buildId=1234) | 🏃 | 2022-10-12 20:24 | 2022-10-12 20:24 |
+
 ### microsoft-go4
 
 | ID | Status | Started | Last Report |
@@ -22,6 +28,15 @@
     "Symbol": "🏃",
     "LastUpdate": "2022-10-12T20:23:44.0841548Z",
     "StartTime": "2022-10-12T20:23:44.0841548Z"
+  },
+  {
+    "ID": "12343",
+    "Version": "",
+    "Name": "microsoft-go3",
+    "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=1234",
+    "Symbol": "🏃",
+    "LastUpdate": "2022-10-12T20:24:58.3540854Z",
+    "StartTime": "2022-10-12T20:24:58.3540854Z"
   },
   {
     "ID": "12344",
