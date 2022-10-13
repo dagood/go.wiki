@@ -10,7 +10,7 @@ For more information about the microsoft/go release process, see [docs/release-p
 
 | ID | Status | Started | Last Report |
 | --- | --- | --- | --- |
-| [1238](https://dev.azure.com/dnceng/internal/_build/results?buildId=1238) | 🏃 | 2022-10-13 21:48 | 2022-10-13 21:48 |
+| [1238](https://dev.azure.com/dnceng/internal/_build/results?buildId=1238) | 🏃 | 2022-10-13 21:48 | 2022-10-13 21:49 |
 
 <sub>This data is maintained in a [GitHub wiki page](https://github.com/dagood/go/wiki/releasego-report-for-issue-9). The text above is a complete copy. Edits to the GitHub issue will be discarded.</sub>
 
@@ -21,7 +21,7 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Name": "microsoft-go",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=1238",
     "Symbol": "🏃",
-    "LastUpdate": "2022-10-13T21:48:53.189181Z",
+    "LastUpdate": "2022-10-13T21:49:13.1143689Z",
     "StartTime": "2022-10-13T21:48:22.8451988Z"
   }
 ] DATA -->
