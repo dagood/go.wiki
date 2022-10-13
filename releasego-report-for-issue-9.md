@@ -21,7 +21,7 @@ For more information about the microsoft/go release process, see [docs/release-p
     "Name": "microsoft-go",
     "URL": "https://dev.azure.com/dnceng/internal/_build/results?buildId=1238",
     "Symbol": "🏃",
-    "LastUpdate": "2022-10-13T21:48:22.8451988Z",
+    "LastUpdate": "2022-10-13T21:48:53.189181Z",
     "StartTime": "2022-10-13T21:48:22.8451988Z"
   }
 ] DATA -->
